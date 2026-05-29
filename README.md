@@ -1,0 +1,1 @@
+A repository of all hobby code I write without AI tools. For the love of the art.
