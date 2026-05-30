@@ -2,7 +2,7 @@ import math
 
 
 class NumberGuessingGame:
-    _LOW = 1000
+    _LOW = 1
     _HIGH = 1000000
 
     def __init__(self) -> None:
